@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>PROJECT VICE — Open World Prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading"><div class="loader"></div><b>PROJECT VICE</b><span>Stadt wird geladen …</span></div>
+<div id="hud">
+  <div class="brand">PROJECT <b>VICE</b></div>
+  <div class="stats"><span id="mode">ZU FUSS</span><span id="clock">18:42</span><span id="money">$ 2.450</span></div>
+  <div id="mission"><small>AKTUELLES ZIEL</small><strong id="missionTitle">Lieferroute: Vice Bay</strong><span id="missionText">Fahre oder laufe zum leuchtenden Wegpunkt.</span><span id="missionProgress">STOPP 1/3 · BELOHNUNG $750</span></div>
+  <div id="hint">WASD bewegen · Maus umsehen · E ein-/aussteigen · Shift sprinten</div>
+</div>
+<div id="crosshair"></div>
+<div id="mobile">
+  <div class="stick" id="moveStick"><div class="nub"></div></div>
+  <div class="mobileActions"><button id="enterBtn">EINSTEIGEN</button><button id="jumpBtn">SPRINGEN</button><button id="runBtn">SPRINT</button></div>
+  <div class="lookZone" id="lookZone"></div>
+</div>
+<div id="toast"></div>
+<div id="help"><b>PROJECT VICE</b><br>WASD / Pfeile: Bewegen<br>Maus: Kamera · E: Auto<br>Shift: Sprint · Leertaste: Springen<br><small>Klicke ins Spiel, um die Maussteuerung zu aktivieren.</small></div>
+<script type="module" src="game.js"></script>
+</body></html>
